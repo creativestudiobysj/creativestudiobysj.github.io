@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+
+  <meta name="description"
+    content="Creative Studio By Shafaq Juda creates AI-powered product advertisements, cinematic videos, brand commercials and visual experiences.">
+
+  <title>Creative Studio By SJ | Turning Ideas Into Visual Magic</title>
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- MAIN WEBSITE -->
+
+  <main id="mainWebsite">
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+      <a href="#home" class="logo">
+        CREATIVE STUDIO <span>BY Shafaq Juda</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#intro">INTRO</a>
+        <a href="#home">HOME</a>
+        <a href="#work">PORTFOLIO</a>
+        <a href="#services">SERVICES</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact" class="nav-contact">LET'S TALK ↗</a>
+      </nav>
+    </header>
+
+     
+<!-- CINEMATIC INTRO SECTION -->
+
+<section class="section cinematic-intro" id="intro">
+
+  <div class="cinematic-intro-content">
+
+    <!-- LEFT: INTRO TEXT -->
+
+    <div class="cinematic-intro-text">
+
+      <p class="eyebrow">
+        EXPERIENCE THE CREATIVE WORLD
+      </p>
+
+      <h2>
+        A GLIMPSE INTO<br>
+        <span>MY CREATIVE WORLD.</span>
+      </h2>
+
+      <div class="intro-divider"></div>
+
+      <p class="intro-description">
+        Every idea has a story. Experience how imagination,
+        creativity and AI come together to create visual magic.
+      </p>
+
+    </div>
+
+    <!-- RIGHT: INTRO VIDEO -->
+
+    <div class="cinematic-intro-media">
+
+      <div class="intro-video-wrapper">
+
+        <video id="welcomeVideo"
+          controls
+          playsinline
+          preload="metadata">
+
+          <source src="assets/videos/welcome.mp4"
+            type="video/mp4">
+
+          Your browser does not support HTML video.
+
+        </video>
+
+      </div>
+
+      <div class="intro-video-actions">
+
+        <button class="intro-control-btn"
+          id="toggleSoundBtn"
+          type="button"
+          aria-pressed="false">
+          SOUND OFF
+        </button>
+
+        <button class="intro-control-btn"
+          id="replayIntroBtn"
+          type="button">
+          REPLAY ↻
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <p class="eyebrow">
+          AI VIDEO CREATION / CREATIVE STORYTELLING
+        </p>
+
+        <h1>
+          TURNING IDEAS<br>
+          INTO <span>VISUAL MAGIC.</span>
+        </h1>
+
+        <p class="hero-description">
+          Transforming imagination into powerful AI-generated
+          videos, cinematic advertisements and unforgettable
+          visual experiences for brands.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="primary-btn">
+            EXPLORE MY WORK ↗
+          </a>
+
+          <a href="#contact" class="text-link">
+            START A PROJECT →
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>CREATIVE STUDIO BY Shafaq Juda</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+
+      <div class="hero-decoration">SJ</div>
+    </section>
+
+
+    <!-- PORTFOLIO -->
+
+    <section class="section work" id="work">
+
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE CREATIVE ARCHIVE</p>
+
+        <h2>SELECTED <span>WORKS.</span></h2>
+
+        <p>
+          AI-generated visual stories designed to capture
+          attention, increase sales and make brands unforgettable.
+        </p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">
+          ALL WORK
+        </button>
+
+        <button class="filter-btn" data-filter="cinematic">
+          CINEMATIC COMMERCIALS
+        </button>
+
+        <button class="filter-btn" data-filter="commercial">
+          AI CHARACTER SPOKESPERSON COMMERCIALS
+        </button>
+
+        <button class="filter-btn" data-filter="product">
+          UGC-STYLE PRODUCT ADS
+        </button>
+
+        <button class="filter-btn" data-filter="fashion">
+          FASHION
+        </button>
+
+        <button class="filter-btn" data-filter="reels">
+          SOCIAL REELS
+        </button>
+
+        <button class="filter-btn" data-filter="animation">
+          ANIMATION
+        </button>
+
+        <!-- <button class="filter-btn" data-filter="cinematic">
+          CINEMATIC
+        </button> -->
+        
+        <!-- <button class="filter-btn" data-filter="commercial">
+          ADVERTISEMENTS REELS
+        </button> -->
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+
+      <p class="gallery-note">
+        MORE VISUAL STORIES. MORE CREATIVE POSSIBILITIES.
+      </p>
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="section services" id="services">
+
+      <div class="section-heading">
+        <p class="eyebrow">02 / WHAT I CREATE</p>
+
+        <h2>CREATIVE SERVICES.<br>
+          <span>LIMITLESS POSSIBILITIES.</span>
+        </h2>
+
+        <p>
+          Visual content that helps businesses tell their
+          stories in a more engaging way.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card">
+          <span>01</span>
+          <h3>AI PRODUCT ADVERTISEMENTS</h3>
+          <p>Eye-catching product visuals and advertisements that bring products to life.</p>
+        </article>
+
+        <article class="service-card">
+          <span>02</span>
+          <h3>AI CINEMATIC VIDEOS</h3>
+          <p>Immersive cinematic scenes, visual storytelling and creative films.</p>
+        </article>
+
+        <article class="service-card">
+          <span>03</span>
+          <h3>AI BRAND COMMERCIALS</h3>
+          <p>Creative commercial content designed to communicate brand identity.</p>
+        </article>
+
+        <article class="service-card">
+          <span>04</span>
+          <h3>AI FASHION VIDEOS</h3>
+          <p>Stylish fashion campaigns, lifestyle visuals and editorial content.</p>
+        </article>
+
+        <article class="service-card">
+          <span>05</span>
+          <h3>AI SOCIAL MEDIA REELS</h3>
+          <p>Short-form vertical content made for social media audiences.</p>
+        </article>
+
+        <article class="service-card">
+          <span>06</span>
+          <h3>AI ANIMATION</h3>
+          <p>Creative animated visuals that turn imaginative concepts into motion.</p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="section about" id="about">
+
+      <p class="eyebrow">03 / THE CREATIVE MIND</p>
+
+      <h2>
+        IMAGINATION IS THE<br>
+        <span>BEGINNING OF EVERYTHING.</span>
+      </h2>
+
+      <p class="about-description">
+        Welcome to Creative Studio By Shafaq Juda
+
+        I create AI-generated videos that bring ideas,
+        products and brand stories to life.
+
+        By combining creative direction, visual storytelling
+        and AI-powered tools, I aim to create engaging
+        visual experiences that help businesses stand out.
+      </p>
+
+      <div class="about-signature">
+        <span>CREATIVE STUDIO BY Shafaq Juda</span>
+        <span>TURNING IDEAS INTO VISUAL MAGIC.</span>
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="section contact" id="contact">
+
+      <p class="eyebrow">04 / LET'S CREATE SOMETHING</p>
+
+      <h2>
+        YOUR IDEA.<br>
+        <span>MY NEXT CREATION.</span>
+      </h2>
+
+      <p>
+        Have a product, business or creative concept in mind?
+        Let's turn your vision into something extraordinary.
+      </p>
+
+      <div class="contact-actions">
+        <a href="mailto:shafaqjuda@gmail.com"
+          class="primary-btn">
+          EMAIL ME ↗
+        </a>
+
+        <!-- <a href="https://wa.me/YOURNUMBER"
+          class="whatsapp-btn"
+          target="_blank"
+          rel="noopener noreferrer">
+          CONNECT ON INSTAGRAM ↗
+        </a> -->
+      </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+      <a href="#home" class="logo">
+        CREATIVE STUDIO <span>BY Shafaq Juda</span>
+      </a>
+
+      <p>TURNING IDEAS INTO VISUAL MAGIC.</p>
+
+      <p>© 2026 CREATIVE STUDIO BY Shafaq Juda</p>
+    </footer>
+
+  </main>
+
+  <!-- VIDEO VIEWER -->
+
+  <div class="lightbox" id="lightbox"
+    aria-hidden="true" role="dialog"
+    aria-label="Video preview">
+
+    <button class="lightbox-close" id="lightboxClose"
+      aria-label="Close video">×</button>
+
+    <video id="lightboxVideo" controls playsinline></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
